@@ -3,6 +3,10 @@
 ## Project Overview
 An interactive Power BI dashboard analyzing 10,000 bank customers to identify churn patterns, high-risk customer segments and opportunities to improve customer retention.
 
+## Dashboard Preview
+
+![Bank Customer Churn Dashboard](Dashboard.png)
+
 ## Tools & Technologies
 - Power BI Desktop
 - Power Query
